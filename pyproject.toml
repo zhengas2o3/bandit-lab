@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bandit-lab"
+version = "0.1.0"
+description = "A zero-dependency multi-armed bandit simulation and policy-comparison CLI"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Ruizhao Zheng" },
+]
+keywords = ["multi-armed-bandit", "reinforcement-learning", "ucb", "thompson-sampling", "simulation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+bandit-lab = "bandit_lab.cli:main"
+
+[tool.setuptools]
+packages = ["bandit_lab"]
